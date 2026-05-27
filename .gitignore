@@ -1,0 +1,9 @@
+# avoid adding large data parts that should be reproduced to repository
+data/*
+!data/sample_bins
+
+# avoid adding caches to repository
+__pycache__
+
+# results generated for test
+results
