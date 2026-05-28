@@ -1,7 +1,8 @@
-# scSMASH
+# scSMASH - Profiling of Copy Number Variations at the Single-Cell Level
 
-The software from this git-repository relates to the following
-scientific article:
+
+This software repository on https://github.com/spang-lab/scSMASH
+relates to the following scientific article:
 
 Robust profiling of copy number variations enables tumor cell
 identification at the single-cell level
