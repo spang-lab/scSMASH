@@ -20,7 +20,7 @@ folder_BRCA_lymphos = "P23c_SMASH_run4/"
 This performs the new version of SMASH on the data with a cutoff of 16 and a handling of duplicates with a logarithmic correction (default). 
 '''
 
-outdir = path_data_user + "SMASHsc_on_BRCA_and_lymphoblasts"
+outdir = path_data_user + "SMASHsc_" + folder_BRCA_lymphos
 if not os.path.exists(outdir):
     os.mkdir(outdir)
 
