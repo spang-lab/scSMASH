@@ -128,4 +128,4 @@ $ python3 example_smash_runs.py
 ```
 
 This reads data from the directory data/P23c_SMASH_run4/ and writes
-results into results/SMASHsc_on_BRCA_and_lymphoblasts/.
+results into results/SMASHsc_P23c_SMASH_run4/.
