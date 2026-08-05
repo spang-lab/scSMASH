@@ -70,7 +70,6 @@ if str(input("Would you like to install packages? Then enter y.")) == "y":
 if not os.path.exists(path_data + "STAR/"):
     os.mkdir(path_data + "STAR/")
 #for creating the STAR database, these two files are needed:
-b
 #genome
 if not os.path.exists(path_data + "STAR/Homo_sapiens.GRCh37.75.dna.primary_assembly.fa.gz"):
 	urllib.request.urlretrieve("ftp://ftp.ensembl.org/pub/release-75/fasta/homo_sapiens/dna/Homo_sapiens.GRCh37.75.dna.primary_assembly.fa.gz", path_data + "STAR/Homo_sapiens.GRCh37.75.dna.primary_assembly.fa.gz")
