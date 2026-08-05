@@ -7,13 +7,12 @@ relates to the following scientific article:
 Robust profiling of copy number variations enables tumor cell
 identification at the single-cell level
 Sarah M. Hücker* 1, Sibylle Wilfling* 2,3, Jens Kunze 1, Enrico
-
 O. Mayer 2, Barbara Alberter 1, Sebastian Scheitler 1, Christoph
 A. Klein 1,4, Claudio Lottaz 2, Stefan Kirsch 1
 
 ## Installation
 
-The software needs the following dependences from Linux, Python and R:
+The software needs the following dependencies from Linux, Python and R:
 
 ### Python modules
 
@@ -36,7 +35,7 @@ bbmap - https://sourceforge.net/projects/bbmap
 
 ### Installation using conda
 
-For installation of needed Python-moduls and R-packages, you can use
+For installation of needed Python-modules and R-packages, you can use
 an installation script in conda. Have a look at the following link for
 more information on conda:
 
@@ -65,7 +64,8 @@ The environment can now be activated with:
 $ conda activate smash
 ```
 
-Then, change to src/0_Setups/ and update all paths in init.py Befor starting setup.py using python 3.8.5.
+Then, change to src/0_Setups/ and update all paths in init.py before
+starting setup.py using python 3.8.5.
 
 ```bash
 $ cd src/0_Setups/
@@ -81,7 +81,7 @@ from the following scientific article:
 
 Wang, Z. et al. SMASH, a fragmentation and sequencing method for
 genomic copy number analysis. Genome research 26, 844–851;
-10.1101/gr.201491.115 (2016).  Jobanputra
+10.1101/gr.201491.115 (2016).
 
 The data used for analysis is expected in the data-directory in the
 git repository. However, the large data parts are not to be stored in
@@ -128,4 +128,4 @@ $ python3 example_smash_runs.py
 ```
 
 This reads data from the directory data/P23c_SMASH_run4/ and writes
-results into results/SMASHsc_on_BRCA_and_lymphoblasts/.
+results into results/SMASHsc_P23c_SMASH_run4/.
